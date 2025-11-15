@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>golden Temple</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Google Translate -->
+  <script type="text/javascript">
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement({
+        pageLanguage: 'en',
+        includedLanguages: 'en,hi,ta,te,kn,ml,gu,bn,pa,ur',
+        layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+      }, 'google_translate_element');
+    }
+  </script>
+  <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f4;
+      text-align: center;
+    }
+
+    header {
+      background-color: #dec10b;
+      color: black;
+      padding: 20px;
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    section {
+      max-width: 900px;
+      margin: 20px auto;
+      padding: 20px;
+      background-color: #fff;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      border-radius: 10px;
+      text-align: left;
+    }
+
+    section h2 {
+      color: #1a237e;
+      border-bottom: 2px solid #ccc;
+      padding-bottom: 5px;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      margin: 20px 0;
+      border-radius: 10px;
+    }
+
+    iframe {
+      width: 100%;
+      height: 400px;
+      border: none;
+      border-radius: 10px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 10px;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      font-size: 18px;
+      color: #000;
+    }
+
+    a:hover {
+      color: #dec10b;
+    }
+
+    #chatbot-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #dec10b;
+      border: none;
+      border-radius: 50%;
+      padding: 15px;
+      font-size: 24px;
+      cursor: pointer;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    #google_translate_element {
+      position: fixed;
+      top: 10px;
+      right: 10px;
+      z-index: 1000;
+    }
+     .travel-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.travel-btn {
+  background: #fff3cd;
+  border: 2px solid #ffe082;
+  border-radius: 14px;
+  padding: 20px;
+  width: 240px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.travel-btn:hover {
+  background-color: #ffecb3;
+  transform: scale(1.03);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.travel-btn h3 {
+  margin-bottom: 10px;
+  color: #6d4c41;
+  font-size: 18px;
+}
+
+#travel-btn {
+  background-color: #dec10b;
+  color: black;
+  font-weight: bold;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  margin: 20px auto;
+  display: block;
+  transition: background 0.3s ease;
+}
+
+#travel-btn:hover {
+  background-color: #c9ab09;
+}
+  </style>
+</head>
+
+<body>
+  <header> GOLDEN TEMPLE</header>
+
+  <!-- Google Translate -->
+  <div id="google_translate_element"></div>
+
+  <section>
+    <h2>History of Golden Temple</h2>
+    <img src="https://1.bp.blogspot.com/-SwoB_RpA3-k/VB7bqoIEz0I/AAAAAAAASJ8/xs_5pCLrL3c/s1600/amritsar%2Bgolden%2Btemple%2Bmorning1.jpg" alt="Temple View">
+    <p id="history">
+           Guru Ram Das, the 4th Sikh Guru commenced the digging of Amrit Sarovar (Holy Tank) of Sri Harmandir Sahib in 1577 A.D., which was later brick-lined by Sri Guru Arjan Dev Ji (5th Sikh Guru) on December 15, 1588. He also started the construction of Sri Harimandir Sahib.
+            Sri Guru Granth Sahib (scripture of the Sikhs), after its compilation, was first installed at Sri Harimandir Sahib on August 16, 1604 A.D. A devout Sikh, Baba Budha Ji was appointed its first Head Priest.
+            The present-day Gurudwara was renovated in 1764 by Jassa Singh Ahluwalia, a prominent Sikh leader.
+            In the early 19th century, Maharaja Ranjit Singh safeguarded Punjab from external attack and covered the upper flors of the Gurudwara gith here 750kg of gold, which bagged its name -“The Golden temple”.
+
+
+     </p>
+    <div>
+  <button onclick="speakText('history')">🔊 Speak</button>
+  <button onclick="pauseSpeech()">⏸️ Pause</button>
+  <button onclick="resumeSpeech()">▶️ Resume</button>
+  <button onclick="stopSpeech()">⏹️ Stop</button>
+</div>
+
+
+    <h2>Significance of the Temple</h2>
+    <img src="https://3.bp.blogspot.com/_uBYklr636lA/TT_p5439FsI/AAAAAAAAAB8/wLdVG9qW9F4/s1600/inside+golden+temple+2.jpg" alt="Deity">
+    <p id="significance">
+          The Golden Temple or the Harmandir Sahib is the living symbol of the historical and spiritual traditions of Sikhism.Ever since its foundation, the temple and the surrounding tank or holy nectar, is an inspiration to the Sikh community.The temple has become a significant and unparalleled establishment as a pilgrimage place.
+
+    </p>
+    <button onclick="speakText('significance')">🔊 Speak</button>
+    <button onclick="pauseSpeech()">⏸️ Pause</button>
+    <button onclick="resumeSpeech()">▶️ Resume</button>
+    <button onclick="stopSpeech()">⏹️ Stop</button>
+
+
+    
+    <section id="timings" style="background-color:#fff3cd; padding: 30px; border-radius: 15px; margin-top: 40px;">
+  <h2 style="text-align:center; color:#6d4c41;">🕰️ Temple Timings-</h2>
+    <p>The temple is open every day with these timings:</p>
+    <ul>
+      <li>The Golden Temple is open every day of the week and timings are 2:30 am to 10:00 pm</li>
+
+
+    </ul>
+    </section>
+    <!-- Toggle Button -->
+<button onclick="toggleGoldenFest()" id="toggle-goldenfest-btn"
+  style="margin: 20px auto; display: block; background-color: #bfa000; color: white; border: none; padding: 10px 20px; border-radius: 8px; font-size: 16px;">
+  ✨ Show Festival Calendar – Golden Temple, Amritsar
+</button>
+
+<!-- Festival Info Section -->
+<div id="golden-festival-wrapper" style="display: none;">
+  <section id="festival-calendar" style="background-color:#fffde7; padding: 30px; border-radius: 15px; margin-top: 40px;">
+    <h2 style="text-align:center; color:#bfa000;">📅 Festival Calendar – Sri Harmandir Sahib (Golden Temple)</h2>
+    <p style="text-align:center; font-size:16px; color:#5d4037;">
+      These sacred Sikh festivals are celebrated with deep devotion, music, langar, and spiritual radiance at the Golden Temple.
+    </p>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin-top: 30px;">
+
+      <div style="background:#fff9c4; padding:20px; border-radius:12px;">
+        <h3 style="color:#f9a825;">🎉 Guru Nanak Jayanti (Oct/Nov)</h3>
+        <p>Birth of Guru Nanak Dev Ji. The temple is beautifully lit, with 3-day Akhand Path, Nagar Kirtan, and night kirtan darbars.</p>
+        <strong>Best Time:</strong> Evening kirtan & fireworks (Guru Purab night).
+      </div>
+
+      <div style="background:#fffde7; padding:20px; border-radius:12px;">
+        <h3 style="color:#f57f17;">🕯️ Bandi Chhor Divas / Diwali (Oct/Nov)</h3>
+        <p>Celebrates Guru Hargobind Sahib Ji’s return. Golden Temple is lit with diyas and fireworks illuminate the sarovar.</p>
+        <strong>Best Time:</strong> After sunset – lighting ceremony & fireworks.
+      </div>
+
+      <div style="background:#fff9c4; padding:20px; border-radius:12px;">
+        <h3 style="color:#ffa000;">🎂 Guru Gobind Singh Jayanti (Dec/Jan)</h3>
+        <p>Birth anniversary of the 10th Guru. Recitation of hymns, katha, and langar seva take place at large scale.</p>
+        <strong>Best Time:</strong> Morning ardas and afternoon shabad kirtan.
+      </div>
+
+      <div style="background:#fffde7; padding:20px; border-radius:12px;">
+        <h3 style="color:#ff8f00;">📿 Vaisakhi (April 13/14)</h3>
+        <p>Marks the founding of Khalsa Panth. Major gathering, Amrit Sanchar ceremony, and Nagar Kirtan near the temple complex.</p>
+        <strong>Best Time:</strong> Full day (Langar, Kirtan, and Parikrama).
+      </div>
+
+      <div style="background:#fff9c4; padding:20px; border-radius:12px;">
+        <h3 style="color:#a18800;">🎶 Daily Kirtan & Langar Seva</h3>
+        <p>Every day thousands gather for live Gurbani Kirtan, langar seva, and to take a dip in the Amrit Sarovar.</p>
+        <strong>Best Time:</strong> Early morning Amrit Vela (4 AM – 6 AM) & evening Rehraas Sahib.
+      </div>
+
+    </div>
+
+    <div style="text-align:center; margin-top:30px;">
+      <p style="font-size:16px; color:#6d4c41;">✨ <strong>Best Time to Visit:</strong> October–March (Pleasant weather + major festivals)</p>
+    </div>
+  </section>
+</div>
+<section id="golden-temple-prasadam" style="background-color:#fffde7; padding: 30px; border-radius: 15px; margin-top: 40px;">
+  <h2 style="text-align:center; color:#f57f17;">🙏 Langar (Prasadam) at Golden Temple – Harmandir Sahib</h2>
+
+  <p style="font-size: 17px; text-align: justify; padding: 10px;">
+    At the <strong>Golden Temple</strong), Amritsar, the sacred offering to devotees is the world-famous <strong>Langar</strong> – a free community meal that symbolizes equality, humility, and service.
+  </p>
+
+  <p style="font-size: 17px; text-align: justify; padding: 10px;">
+    Served in the <strong>Guru Ram Das Langar Hall</strong>, it operates 24x7 and feeds over <strong>1 lakh people daily</strong>, regardless of caste, religion, or status. The food is simple, wholesome, and prepared with devotion by **volunteers (Sevadars)**.
+  </p>
+
+  <ul style="font-size: 16px; padding-left: 20px;">
+    <li><strong>📍 Location:</strong> Guru Ram Das Langar Hall, Golden Temple Complex, Amritsar</li>
+    <li><strong>⏰ Timings:</strong> 24x7 (continuous service)</li>
+    <li><strong>🍲 Menu Includes:</strong> Roti, Dal, Sabzi, Rice, Kheer, and water</li>
+    <li><strong>🧑‍🍳 Volunteers:</strong> All food is prepared and served by thousands of daily Sevadars</li>
+  </ul>
+
+  <div style="text-align:center; margin-top: 20px;">
+    <a href="https://www.sgpc.net/donation/" target="_blank"
+       style="padding: 10px 16px; background-color: #f57f17; color: white; text-decoration: none; border-radius: 8px; font-weight: bold;">
+      🙏 Donate to Langar Seva (SGPC)
+    </a>
+  </div>
+</section>
+
+
+    <h2>Location</h2>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3397.5074244376124!2d74.87394367589074!3d31.619954374168582!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39197dbf25d15bf7%3A0xc7c4ed739c79232a!2sGOLDEN%20TEMPLE%20AMRITSAR!5e0!3m2!1sen!2sin!4v1707994054623!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+    <h2>360° Temple View</h2>
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!4v1750309186341!6m8!1m7!1sCAoSFkNJSE0wb2dLRUlDQWdJQ0V6cHFhTVE.!2m2!1d31.6191825948281!2d74.87695307535888!3f345.2855690573452!4f-10.771960284827443!5f0.7820865974627469"
+ 
+      allowfullscreen 
+      loading="lazy">
+    </iframe>
+  </section>
+
+<button onclick="toggleTravel()" id="travel-btn" style="margin: 20px auto; display: block; background-color: #6d4c41; color: white; border: none; padding: 10px 20px; border-radius: 8px; font-size: 16px;">
+  🧭 View Travel Essentials
+</button>
+
+<!-- Travel Info Section -->
+<div id="travel-section" style="display:none; background-color: #fff3cd; padding: 30px; border-radius: 12px; margin-top: 20px;">
+  <h2 style="text-align:center; color:#6d4c41;">🧭 Golden Temple (Sri Harmandir Sahib) Travel Essentials</h2>
+
+  <div class="travel-buttons" style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center;">
+
+    <!-- Railway Station -->
+    <div class="travel-btn" style="background:#ffffff; padding:20px; border-radius:12px; width:280px; box-shadow:0 4px 6px rgba(0,0,0,0.1);">
+      <h3 style="color:#6d4c41;">🚉 Railway Station</h3>
+      <p><strong>Amritsar Junction (ASR)</strong><br>📍 2.5 km from Golden Temple<br>Auto rickshaws and cabs available</p>
+      <a href="https://www.irctc.co.in/nget/train-search" target="_blank" style="display:inline-block; margin-top:10px; padding:8px 15px; background:#6d4c41; color:white; text-decoration:none; border-radius:6px;">
+        🚆 Book Train to Amritsar
+      </a>
+    </div>
+
+    <!-- Airport -->
+    <div class="travel-btn" style="background:#ffffff; padding:20px; border-radius:12px; width:280px; box-shadow:0 4px 6px rgba(0,0,0,0.1);">
+      <h3 style="color:#6d4c41;">✈️ Nearest Airport</h3>
+      <p><strong>Sri Guru Ram Dass Jee Int'l Airport (ATQ)</strong><br>📍 12 km from temple<br>Direct flights from Delhi, Mumbai, Dubai</p>
+      <a href="https://www.makemytrip.com/flights/" target="_blank" style="display:inline-block; margin-top:10px; padding:8px 15px; background:#6d4c41; color:white; text-decoration:none; border-radius:6px;">
+        ✈️ Book Flight to Amritsar
+      </a>
+    </div>
+
+    <!-- By Road -->
+    <div class="travel-btn" style="background:#ffffff; padding:20px; border-radius:12px; width:280px; box-shadow:0 4px 6px rgba(0,0,0,0.1);">
+      <h3 style="color:#6d4c41;">🚌 By Road</h3>
+      <p>Connected by buses from Chandigarh, Delhi, Pathankot<br>Taxi and cab services easily available</p>
+    </div>
+
+    <!-- Nearby Places -->
+    <div class="travel-btn" style="background:#ffffff; padding:20px; border-radius:12px; width:280px; box-shadow:0 4px 6px rgba(0,0,0,0.1);">
+      <h3 style="color:#6d4c41;">🧳 Nearby Places to Visit</h3>
+      <ul style="padding-left: 16px; font-size: 15px;">
+        <li>📍 Jallianwala Bagh – 300 m</li>
+        <li>📍 Partition Museum – 500 m</li>
+        <li>📍 Durgiana Temple – 1.5 km</li>
+        <li>📍 Gobindgarh Fort – 2.5 km</li>
+        <li>📍 Wagah Border – 30 km (Flag-lowering ceremony)</li>
+      </ul>
+    </div>
+
+    <!-- Hotels -->
+    <div class="travel-btn" style="background:#ffffff; padding:20px; border-radius:12px; width:280px; box-shadow:0 4px 6px rgba(0,0,0,0.1);">
+      <h3 style="color:#6d4c41;">🏨 Nearby Hotels</h3>
+      <p>Golden Sarovar<br>Ramada Amritsar<br>Temple Sarai (Free lodging for pilgrims)</p>
+    </div>
+
+    <!-- Tips & Booking -->
+    <div class="travel-btn" style="background:#ffffff; padding:20px; border-radius:12px; width:280px; box-shadow:0 4px 6px rgba(0,0,0,0.1);">
+      <h3 style="color:#6d4c41;">📝 Travel Tips</h3>
+      <p>✔ Head covering mandatory<br>✔ No footwear beyond marble floor<br>✔ Carry minimal luggage<br>✔ Open 24x7, visit during sunrise or sunset for divine view</p>
+      <p>✔ Watch live Darshan at <a href="https://sgpc.net/live/" target="_blank">sgpc.net/live</a></p>
+    </div>
+
+  </div>
+</div>
+
+  <p><a href="index.html">← Back to Home</a></p>
+  
+
+
+    <!-- 🛕 Floating TempleChatbot -->
+<div id="chatbot-icon" onclick="toggleChat()">🛕</div>
+
+<div id="chatbot-window" class="chatbot">
+  <div id="chat-box"></div>
+  <input type="text" id="user-input" placeholder="Ask about temples in Bharat">
+  <button onclick="sendMessage()">Send</button>
+</div>
+
+<!-- Load chatbot logic -->
+<script src="chatbot.js"></script>
+  
+  <script>
+  let utterance;
+
+  function speakText(id) {
+    const element = document.getElementById(id);
+    if (!element) {
+      alert("Element with ID '" + id + "' not found.");
+      return;
+    }
+    stopSpeech(); // Stop any existing speech
+    utterance = new SpeechSynthesisUtterance(element.innerText);
+    utterance.lang = 'en-IN'; // or 'en-US' if IN doesn't work
+    utterance.rate = 1;
+    utterance.pitch = 1;
+    speechSynthesis.speak(utterance);
+  }
+
+  function pauseSpeech() {
+    if (speechSynthesis.speaking && !speechSynthesis.paused) {
+      speechSynthesis.pause();
+    }
+  }
+
+  function resumeSpeech() {
+    if (speechSynthesis.paused) {
+      speechSynthesis.resume();
+    }
+  }
+
+  function stopSpeech() {
+    speechSynthesis.cancel();
+  }
+</script>
+<script>
+  function toggleGoldenFest() {
+    const section = document.getElementById("golden-festival-wrapper");
+    section.style.display = section.style.display === "none" ? "block" : "none";
+  }
+</script>
+<script>
+  function toggleTravel() {
+    const section = document.getElementById("travel-section");
+    const btn = document.getElementById("travel-btn");
+
+    if (section.style.display === "none") {
+      section.style.display = "block";
+      btn.innerText = "❌ Hide Travel Essentials";
+    } else {
+      section.style.display = "none";
+      btn.innerText = "🧭 View Travel Essentials";
+    }
+  }
+</script>
+
+
+</body>
+</html>

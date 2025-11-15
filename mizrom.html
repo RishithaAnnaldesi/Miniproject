@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>golden Temple</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Google Translate -->
+  <script type="text/javascript">
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement({
+        pageLanguage: 'en',
+        includedLanguages: 'en,hi,ta,te,kn,ml,gu,bn,pa,ur',
+        layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+      }, 'google_translate_element');
+    }
+  </script>
+  <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f4;
+      text-align: center;
+    }
+
+    header {
+      background-color: #dec10b;
+      color: black;
+      padding: 20px;
+      font-size: 28px;
+      font-weight: bold;
+    }
+
+    section {
+      max-width: 900px;
+      margin: 20px auto;
+      padding: 20px;
+      background-color: #fff;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      border-radius: 10px;
+      text-align: left;
+    }
+
+    section h2 {
+      color: #1a237e;
+      border-bottom: 2px solid #ccc;
+      padding-bottom: 5px;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      margin: 20px 0;
+      border-radius: 10px;
+    }
+
+    iframe {
+      width: 100%;
+      height: 400px;
+      border: none;
+      border-radius: 10px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 10px;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      font-size: 18px;
+      color: #000;
+    }
+
+    a:hover {
+      color: #dec10b;
+    }
+
+    #chatbot-btn {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: #dec10b;
+      border: none;
+      border-radius: 50%;
+      padding: 15px;
+      font-size: 24px;
+      cursor: pointer;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    #google_translate_element {
+      position: fixed;
+      top: 10px;
+      right: 10px;
+      z-index: 1000;
+    }
+     .travel-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.travel-btn {
+  background: #fff3cd;
+  border: 2px solid #ffe082;
+  border-radius: 14px;
+  padding: 20px;
+  width: 240px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.travel-btn:hover {
+  background-color: #ffecb3;
+  transform: scale(1.03);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.travel-btn h3 {
+  margin-bottom: 10px;
+  color: #6d4c41;
+  font-size: 18px;
+}
+
+#travel-btn {
+  background-color: #dec10b;
+  color: black;
+  font-weight: bold;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  margin: 20px auto;
+  display: block;
+  transition: background 0.3s ease;
+}
+
+#travel-btn:hover {
+  background-color: #c9ab09;
+}
+  </style>
+</head>
+
+<body>
+  <header> GOLDEN TEMPLE</header>
+
+  <!-- Google Translate -->
+  <div id="google_translate_element"></div>
+
+  <section>
+    <h2>History of Shree Hanuman Temple</h2>
+    <img src="https://hinduvism.com/wp-content/uploads/2025/01/Shree-Hanuman-Mandir-Aizawl.jpg" alt="Temple View">
+    <p id="history">
+          The Hanuman Mandir in Lunglei, Mizoram, stands as a peaceful spiritual retreat for the small Hindu population in this predominantly Christian state. The temple was established several decades ago by North Indian settlers—mostly from states like Bihar, Uttar Pradesh, and West Bengal—who had moved to Mizoram for work in the government sector, military, and private businesses. With a deep sense of devotion and community, these families came together to build the temple as a sacred space for prayer and cultural continuity.
+
+Over the years, the temple has been maintained through community support and voluntary service. While not large or elaborate, it holds deep emotional and religious value for its devotees. It has weathered time and changing demographics while continuing to offer daily worship, bhajans, and spiritual gatherings. The temple especially comes alive during festivals like Hanuman Jayanti, Diwali, and Ram Navami, when rituals and celebrations are conducted with enthusiasm. Today, the Hanuman Mandir serves not only as a place of worship but also as a symbol of cultural resilience and harmony in the heart of Mizoram.
+     </p>
+    <div>
+  <button onclick="speakText('history')">🔊 Speak</button>
+  <button onclick="pauseSpeech()">⏸️ Pause</button>
+  <button onclick="resumeSpeech()">▶️ Resume</button>
+  <button onclick="stopSpeech()">⏹️ Stop</button>
+</div>
+
+
+    <h2>Significance of the Temple</h2>
+    
+    <p id="significance">
+      The temple is dedicated to Lord Hanuman, the embodiment of strength, devotion, and loyalty. Devotees believe that praying here brings courage, protection, and relief from fear and obstacles. Tuesdays and Saturdays see increased footfall, with special pujas and bhajans conducted regularly. During Hanuman Jayanti, the temple becomes a hub of festivity, drawing Hindus from nearby regions. Despite its remote location, the Hanuman Mandir serves as a symbol of faith, unity, and cultural preservation for Mizoram’s Hindu community.
+
+    </p>
+    <button onclick="speakText('significance')">🔊 Speak</button>
+    <button onclick="pauseSpeech()">⏸️ Pause</button>
+    <button onclick="resumeSpeech()">▶️ Resume</button>
+    <button onclick="stopSpeech()">⏹️ Stop</button>
+
+
+    <!-- Hanuman Temple Timings and Festival Calendar -->
+<div style="background-color: #fff3cd; padding: 30px; border-radius: 12px; margin-top: 20px;">
+  <h2 style="text-align:center; color:#6d4c41;">🕒 Hanuman Temple – Timings & Festival Calendar</h2>
+
+  <!-- Temple Timings -->
+  <div style="background:#ffffff; padding:20px; border-radius:12px; margin-bottom:20px; box-shadow:0 4px 6px rgba(0,0,0,0.1);">
+    <h3 style="color:#6d4c41;">🕉️ Temple Timings</h3>
+    <ul style="font-size:16px; padding-left: 20px;">
+      <li><strong>Opening Hours:</strong> 6:00 AM – 12:00 PM</li>
+      <li><strong>Evening Hours:</strong> 4:00 PM – 8:00 PM</li>
+      <li><strong>Days Open:</strong> Open all days</li>
+      <li><strong>Morning Aarti:</strong> 6:30 AM</li>
+      <li><strong>Evening Aarti:</strong> 6:30 PM</li>
+    </ul>
+  </div>
+
+  <!-- Festival Calendar -->
+  <div style="background:#ffffff; padding:20px; border-radius:12px; box-shadow:0 4px 6px rgba(0,0,0,0.1);">
+    <h3 style="color:#6d4c41;">🎉 Festival Calendar</h3>
+    <ul style="font-size:16px; padding-left: 20px;">
+      <li><strong>📅 Hanuman Jayanti:</strong> Celebrated in Chaitra month (March–April) with bhajans, aartis, and prasad distribution.</li>
+      <li><strong>📅 Ram Navami:</strong> Celebrated with special kirtans and decorations (9th day of Chaitra Navratri).</li>
+      <li><strong>📅 Diwali:</strong> Temple is decorated with diyas and special prayers offered to Lord Hanuman and Rama.</li>
+    </ul>
+  </div>
+</div>
+
+<!-- Prasadam Info -->
+<div style="margin-top: 20px; background-color: #ffe0b2; padding: 20px; border-radius: 10px;">
+  <h3 style="color:#6d4c41; font-family: Arial, sans-serif;">🍮 Hanuman Temple Prasadam</h3>
+  <p style="font-size: 17px; text-align: justify; padding: 10px; font-family: Arial, sans-serif; color: #4e342e;">
+    At the revered <strong>Hanuman Temple in Mizoram</strong>, devotees are blessed with humble and sacred <em>prasadam</em> offerings such as <strong>Boondi Laddu</strong>, <strong>Puliyodarai</strong> (tamarind rice), <strong>Panakam</strong> (sweet jaggery drink), and <strong>Curd Rice</strong>. These offerings are prepared with devotion and served especially on <strong>Saturdays</strong> and during auspicious occasions like <strong>Hanuman Jayanti</strong>.
+  </p>
+
+  <ul style="font-size: 16px; padding-left: 20px; color: #4e342e; font-family: Arial, sans-serif;">
+    <li><strong>📍 Location:</strong> Prasadam is distributed near the sanctum area and temple kitchen after pooja</li>
+    <li><strong>⏰ Timings:</strong> After morning (6:30 AM – 8:00 AM) and evening (6:00 PM – 7:30 PM) aartis</li>
+    </ul>
+</div>
+
+
+    
+
+
+   
+
+    
+<button onclick="toggleTravelHanuman()" id="travel-hanuman-btn" style="margin: 20px auto; display: block; background-color: #6d4c41; color: white; border: none; padding: 10px 20px; border-radius: 8px; font-size: 16px;">
+  🧭 View Travel Essentials
+</button>
+
+<!-- Travel Info Section -->
+<div id="travel-hanuman-section" style="display:none; background-color: #fff3cd; padding: 30px; border-radius: 12px; margin-top: 20px;">
+  <h2 style="text-align:center; color:#6d4c41;">🧭 Hanuman Temple, Aizawl – Travel Essentials</h2>
+
+  <div class="travel-buttons" style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center;">
+
+    <!-- Railway Station -->
+    <div class="travel-btn" style="background:#ffffff; padding:20px; border-radius:12px; width:280px; box-shadow:0 4px 6px rgba(0,0,0,0.1);">
+      <h3 style="color:#6d4c41;">🚉 Nearest Railway Station</h3>
+      <p><strong>Silchar Railway Station (Assam)</strong><br>📍 ~180 km from Aizawl<br>Connect via bus or taxi from Silchar</p>
+      <a href="https://www.irctc.co.in/nget/train-search" target="_blank" style="display:inline-block; margin-top:10px; padding:8px 15px; background:#6d4c41; color:white; text-decoration:none; border-radius:6px;">
+        🚆 Book Train to Silchar
+      </a>
+    </div>
+
+    <!-- Airport -->
+    <div class="travel-btn" style="background:#ffffff; padding:20px; border-radius:12px; width:280px; box-shadow:0 4px 6px rgba(0,0,0,0.1);">
+      <h3 style="color:#6d4c41;">✈️ Nearest Airport</h3>
+      <p><strong>Lengpui Airport (Aizawl)</strong><br>📍 35 km from temple<br>Flights from Kolkata, Guwahati</p>
+      <a href="https://www.makemytrip.com/flights/" target="_blank" style="display:inline-block; margin-top:10px; padding:8px 15px; background:#6d4c41; color:white; text-decoration:none; border-radius:6px;">
+        ✈️ Book Flight to Aizawl
+      </a>
+    </div>
+
+    <!-- By Road -->
+    <div class="travel-btn" style="background:#ffffff; padding:20px; border-radius:12px; width:280px; box-shadow:0 4px 6px rgba(0,0,0,0.1);">
+      <h3 style="color:#6d4c41;">🚌 By Road</h3>
+      <p>Regular bus services from Silchar and Guwahati<br>Local cabs, autos easily available in Aizawl</p>
+    </div>
+
+    <!-- Nearby Places -->
+    <div class="travel-btn" style="background:#ffffff; padding:20px; border-radius:12px; width:280px; box-shadow:0 4px 6px rgba(0,0,0,0.1);">
+      <h3 style="color:#6d4c41;">🧳 Nearby Places to Visit</h3>
+      <ul style="padding-left: 16px; font-size: 15px;">
+        <li>📍 Solomon's Temple – 10 km</li>
+        <li>📍 Durtlang Hills – 7 km</li>
+        <li>📍 Mizoram State Museum – 2.5 km</li>
+        <li>📍 KV Paradise – 4 km</li>
+      </ul>
+    </div>
+
+    <!-- Hotels -->
+    <div class="travel-btn" style="background:#ffffff; padding:20px; border-radius:12px; width:280px; box-shadow:0 4px 6px rgba(0,0,0,0.1);">
+      <h3 style="color:#6d4c41;">🏨 Nearby Hotels</h3>
+      <p>Hotel Regency<br>Hotel Arini<br>The Grand Hotel Aizawl</p>
+    </div>
+
+    <!-- Tips -->
+    <div class="travel-btn" style="background:#ffffff; padding:20px; border-radius:12px; width:280px; box-shadow:0 4px 6px rgba(0,0,0,0.1);">
+      <h3 style="color:#6d4c41;">📝 Travel Tips</h3>
+      <p>✔ Respect local customs<br>✔ Check flight schedules due to weather<br>✔ Photography may be restricted inside temple<br>✔ Best time: October to March</p>
+    </div>
+
+  </div>
+</div>
+
+
+  <p><a href="index.html">← Back to Home</a></p>
+  
+
+
+    <!-- 🛕 Floating TempleChatbot -->
+<div id="chatbot-icon" onclick="toggleChat()">🛕</div>
+
+<div id="chatbot-window" class="chatbot">
+  <div id="chat-box"></div>
+  <input type="text" id="user-input" placeholder="Ask about temples in Bharat">
+  <button onclick="sendMessage()">Send</button>
+</div>
+
+<!-- Load chatbot logic -->
+<script src="chatbot.js"></script>
+  
+  <script>
+  let utterance;
+
+  function speakText(id) {
+    const element = document.getElementById(id);
+    if (!element) {
+      alert("Element with ID '" + id + "' not found.");
+      return;
+    }
+    stopSpeech(); // Stop any existing speech
+    utterance = new SpeechSynthesisUtterance(element.innerText);
+    utterance.lang = 'en-IN'; // or 'en-US' if IN doesn't work
+    utterance.rate = 1;
+    utterance.pitch = 1;
+    speechSynthesis.speak(utterance);
+  }
+
+  function pauseSpeech() {
+    if (speechSynthesis.speaking && !speechSynthesis.paused) {
+      speechSynthesis.pause();
+    }
+  }
+
+  function resumeSpeech() {
+    if (speechSynthesis.paused) {
+      speechSynthesis.resume();
+    }
+  }
+
+  function stopSpeech() {
+    speechSynthesis.cancel();
+  }
+</script>
+<script>
+  function toggleGoldenFest() {
+    const section = document.getElementById("golden-festival-wrapper");
+    section.style.display = section.style.display === "none" ? "block" : "none";
+  }
+</script>
+<script>
+  function toggleTravelHanuman() {
+    const section = document.getElementById('travel-hanuman-section');
+    const btn = document.getElementById('travel-hanuman-btn');
+    const isHidden = section.style.display === 'none';
+    section.style.display = isHidden ? 'block' : 'none';
+    btn.innerHTML = isHidden ? '🧭 Hide Travel Essentials' : '🧭 View Travel Essentials';
+  }
+</script>
+
+
+
+</body>
+</html>
+
+

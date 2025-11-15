@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Temple Booking</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #fff8e1;
+      margin: 0;
+      padding: 20px;
+    }
+
+    section {
+      background: #ffffff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      max-width: 800px;
+      margin: auto;
+    }
+
+    h2, h3 {
+      text-align: center;
+    }
+
+    ul {
+      font-size: 16px;
+      padding-left: 20px;
+    }
+
+    form label {
+      font-weight: bold;
+    }
+
+    form input, form select, form textarea, form button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      margin-bottom: 15px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      font-size: 16px;
+    }
+
+    form button {
+      background-color: #dec10b;
+      color: black;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    form button:hover {
+      background-color: #c9ae0a;
+    }
+
+    #booking-confirmation {
+      background-color: #e8f5e9;
+      padding: 15px;
+      border-radius: 5px;
+      margin-top: 20px;
+      color: #2e7d32;
+    }
+  </style>
+</head>
+<body>
+
+<section>
+  <h2>📅 Temple Darshan / Puja Booking</h2>
+
+  <p style="font-size: 16px; text-align: justify;">
+    You can pre-book darshan and puja tickets for popular temples either through official websites or temple counters. Below are links to official portals where you can book your tickets online.
+  </p>
+
+  <ul>
+    <li><strong>Tirumala (Tirupati):</strong> <a href="https://tirupatibalaji.ap.gov.in" target="_blank">tirupatibalaji.ap.gov.in</a></li>
+    <li><strong>Yadagirigutta:</strong> <a href="https://yadagiriguttatemple.telangana.gov.in/" target="_blank">yadadritemple.telangana.gov.in</a></li>
+    <li><strong>Bhadrachalam:</strong> <a href="https://bhadradritemple.telangana.gov.in/" target="_blank">bhadrachalam.telangana.gov.in</a></li>
+     <li><strong>Kedarnath Temple:</strong>  <a href="https://badrinath-kedarnath.gov.in/online-services/book-puja-online/" target="_blank"> Kerdernath Official Puja & Darshan Booking</a></li>
+      <li><strong>Kashi Vishwanath Temple:</strong><a href="https://www.shrikashivishwanath.org/" target="_blank">Kashi Official Darshan & Puja Booking</a></li>
+    <!-- Add more temples as needed -->
+  </ul>
+
+  <hr>
+
+  <h3>📝 Pre-Booking Request Form (Demo)</h3>
+  <form id="booking-form">
+    <label for="visitorName">👤 Your Name:</label>
+    <input type="text" id="visitorName" name="visitorName" required>
+
+    <label for="templeName">🛕 Temple Name:</label>
+    <select id="templeName" name="templeName" required>
+      <option value="">-- Select Temple --</option>
+      <option value="Tirumala">Tirumala</option>
+      <option value="Yadagirigutta">Yadagirigutta</option>
+      <option value="Bhadrachalam">Bhadrachalam</option>
+      <option value="Kedarnath">Kedarnath</option>
+      <option value="Kashi Vishwanath">Kashi Vishwanath</option>
+    </select>
+
+    <label for="visitDate">📅 Visit Date:</label>
+    <input type="date" id="visitDate" name="visitDate" required>
+
+    <label for="pujaType">🙏 Puja Type:</label>
+    <select id="pujaType" name="pujaType" required>
+      <option value="General Darshan">General Darshan</option>
+      <option value="Special Darshan">Special Darshan</option>
+      <option value="Abhishekam">Abhishekam</option>
+      <option value="Kalyanam">Kalyanam</option>
+    </select>
+
+    <button type="submit">Submit Booking Request</button>
+  </form>
+
+  <div id="booking-confirmation"></div>
+</section>
+
+<script>
+  document.getElementById("booking-form").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    const name = document.getElementById("visitorName").value;
+    const temple = document.getElementById("templeName").value;
+    const date = document.getElementById("visitDate").value;
+    const puja = document.getElementById("pujaType").value;
+
+    const confirmationMessage = `
+      ✅ Thank you, ${name}!
+      Your booking request for <strong>${puja}</strong> at <strong>${temple}</strong> on <strong>${date}</strong> has been noted.
+      Please proceed to the official temple website to complete your booking.
+    `;
+
+    document.getElementById("booking-confirmation").innerHTML = confirmationMessage;
+    this.reset();
+  });
+</script>
+ <p><a href="index.html">← Back to Home</a></p>
+</body>
+</html>

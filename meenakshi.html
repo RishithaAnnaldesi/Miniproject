@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MEENAKSHITemple</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <!-- Google Translate -->
+  <script type="text/javascript">
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement({
+        pageLanguage: 'en',
+        includedLanguages: 'en,hi,ta,te,kn,ml,gu,bn,pa,ur',
+        layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+      }, 'google_translate_element');
+    }
+  </script>
+  <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+  <style>
+    body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to right, #fff8e1, #e3f2fd); /* Soft temple-like colors */
+  text-align: center;
+   }
+
+    header {
+  background-color: #dec10b;
+  color: black;
+  padding: 25px;
+  font-size: 34px;
+  font-weight: bold;
+  text-shadow: 1px 1px 1px #ffffffaa;
+  letter-spacing: 1px;
+}
+
+    section {
+      max-width: 1200px;
+      margin: 20px auto;
+      padding: 20px;
+      background-color: #fff;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      border-radius: 10px;
+      text-align: left;
+    }
+
+    section h2 {
+      color: #1a237e;
+      border-bottom: 2px solid #ccc;
+      padding-bottom: 5px;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      margin: 20px 0;
+      border-radius: 10px;
+    }
+
+    iframe {
+      width: 100%;
+      height: 400px;
+      border: none;
+      border-radius: 10px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 10px;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      font-size: 18px;
+      color: #000;
+    }
+
+    a:hover {
+      color: #dec10b;
+    }
+
+    #chatbot-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #dec10b;
+  border: none;
+  border-radius: 50%;
+  padding: 15px;
+  font-size: 24px;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+}
+
+#chatbot-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.3);
+}
+
+
+    #google_translate_element {
+      position: fixed;
+      top: 10px;
+      right: 10px;
+      z-index: 1000;
+    }
+   .travel-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.travel-btn {
+  background: #fff3cd;
+  border: 2px solid #ffe082;
+  border-radius: 14px;
+  padding: 20px;
+  width: 240px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.travel-btn:hover {
+  background-color: #ffecb3;
+  transform: scale(1.03);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.travel-btn h3 {
+  margin-bottom: 10px;
+  color: #6d4c41;
+  font-size: 18px;
+}
+
+#travel-btn {
+  background-color: #dec10b;
+  color: black;
+  font-weight: bold;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  margin: 20px auto;
+  display: block;
+  transition: background 0.3s ease;
+}
+
+#travel-btn:hover {
+  background-color: #c9ab09;
+}
+  </style>
+</head>
+
+<body>
+  <header>MEENAKSHI TEMPLE</header>
+
+  <!-- Google Translate -->
+  <div id="google_translate_element"></div>
+
+  <section>
+    <h2>History of Meenakshi  Temple</h2>
+   <img src="https://admin.southindiatoursandtravels.com/pages/gallery/24742.jpg" alt="Temple View">
+    <p id="history">
+       The temple is considered to be one of the oldest and most significant temples in India, with a Madurai Meenakshi Amma Temple history that dates back more than 2500 years. According to legend, the temple was built by the Pandya king, Kulasekara Pandya, in the 6th century CE. The king was childless and prayed to Lord Shiva for a child. He was blessed with a daughter who was later named Meenakshi. She was considered to be an incarnation of the goddess Parvati, and at the age of 21, she took over the reins of the kingdom and ruled with great wisdom and justice. Meenakshi later met Lord Shiva, and they fell in love. They were married in a grand ceremony, which was attended by all the gods and goddesses. The temple was built to celebrate their marriage and to honor the goddess Meenakshi.
+
+    </p>
+    <div>
+  <button onclick="speakText('history')">🔊 Speak</button>
+  <button onclick="pauseSpeech()">⏸️ Pause</button>
+  <button onclick="resumeSpeech()">▶️ Resume</button>
+  <button onclick="stopSpeech()">⏹️ Stop</button>
+</div>
+
+
+    <h2>Significance of the Temple</h2>
+    <img src="https://i.pinimg.com/originals/df/49/ca/df49ca1f854f7ce6e63ba235ad4f9e82.jpg" alt="Deity">
+    <p id="significance">
+          Since Meenakshi is the main deity of the temple, the temple signifies the importance of woman in a Tamil Hindu family. The temple also portrays the cordial relationship between Shaivism, Vaishnavism and Shaktism. The Sundareswarar shrine is known as one fifth of 'Pancha Sabhai' (five courts) where Lord Shiva is believed to have performed the cosmic dance. Worship mainly involves rituals and processions.
+          One of the rituals involves placing an image of Sundareswarar inside a palanquin which is then moved to the shrine of Meenakshi. The palanquin is taken into the shrine every night and is brought back to the shrine of Sundareswarar every morning. The devotees usually worship Meenakshi before offering their prayers to Sundareswarar.       
+    </p>
+    <button onclick="speakText('significance')">🔊 Speak</button>
+    <button onclick="pauseSpeech()">⏸️ Pause</button>
+    <button onclick="resumeSpeech()">▶️ Resume</button>
+    <button onclick="stopSpeech()">⏹️ Stop</button>
+
+
+    <h2>Timings</h2>
+    <p>The temple is open every day with these timings:</p>
+    <p></p>
+    <ul>
+       <li>The Madurai Meenakshi Temple is open every day of the week, and the timings are as follows:</li><li>Morning Timings:</li>
+<li>Darshan: 5:00 AM to 12:30 PM</li>
+<li> Pooja: 6:30 AM to 7:15 AM</li>
+<li>Thiruvanandal Pooja: 10:30 AM to 11:15 AM</li>
+<li>Afternoon Timings:</li>
+<li> Darshan: 12:30 PM to 4:00 PM</li>
+<li> Pooja: 4:00 PM to 5:15 PM</li>
+<li>Evening Timings:</li>
+<li> Darshan: 6:00 PM to 9:30 PM</li>
+<li> Pooja: 7:30 PM to 8:15 PM</li>
+  </ul>  
+<!-- Toggle Button -->
+<button onclick="toggleMeenakshiFestivals()" id="meenakshi-fest-toggle"
+  style="margin: 20px auto; display: block; background-color: #6d4c41; color: white; border: none; padding: 10px 20px; border-radius: 8px; font-size: 16px;">
+  🎉 Show Festival Calendar – Meenakshi Temple
+</button>
+
+<!-- Festival Calendar Section -->
+<div id="meenakshi-festivals" style="display: none;">
+  <section style="background:#fff3cd; padding: 30px; border-radius: 15px; margin-top: 30px;">
+    <h2 style="text-align:center; color:#6d4c41;">🎊 Festival Calendar – Meenakshi Amman Temple, Madurai</h2>
+    <p style="text-align:center; font-size:16px; color:#6d4c41;">
+      Explore the divine festivals celebrated at the Meenakshi Temple throughout the year.
+    </p>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin-top: 30px;">
+
+      <div style="background:#fff8e1; padding:20px; border-radius:12px; color:#6d4c41;">
+        <h3>🌺 Chithirai Thiruvizha (April)</h3>
+        <p>Biggest annual festival celebrating the celestial wedding of Meenakshi and Sundareswarar. Includes grand processions and rituals.</p>
+        <strong>Best Time to Visit:</strong> Mid-April (especially day 10–15).
+      </div>
+
+      <div style="background:#fffde7; padding:20px; border-radius:12px; color:#6d4c41;">
+        <h3>🪔 Navaratri (Sep/Oct)</h3>
+        <p>9 nights of worship with alankarams and evening music/dance at the temple premises.</p>
+        <strong>Best Time to Visit:</strong> Last 3 days (Durga Ashtami to Navami).
+      </div>
+
+      <div style="background:#fff8e1; padding:20px; border-radius:12px; color:#6d4c41;">
+        <h3>🔥 Aavani Moolam (August)</h3>
+        <p>Re-enactment of Lord Sundareswarar’s divine plays (Thiruvilayadal) on streets of Madurai.</p>
+        <strong>Best Time to Visit:</strong> Day of Moolam nakshatra in Aavani month.
+      </div>
+
+      <div style="background:#fffde7; padding:20px; border-radius:12px; color:#6d4c41;">
+        <h3>🌕 Float Festival (Jan/Feb)</h3>
+        <p>Deities float on the sacred Mariamman Teppakulam tank illuminated with lamps. Magical sight!</p>
+        <strong>Best Time to Visit:</strong> Full moon night in Thai month.
+      </div>
+
+      <div style="background:#fff8e1; padding:20px; border-radius:12px; color:#6d4c41;">
+        <h3>🌸 Vasanthotsavam (May)</h3>
+        <p>Spring festival where deities are decorated with seasonal flowers and worshipped in Vasantha Mandapam.</p>
+        <strong>Best Time to Visit:</strong> Late May, early morning hours.
+      </div>
+
+    </div>
+
+    <div style="text-align:center; margin-top:30px;">
+      <p style="font-size:16px; color:#6d4c41;"><strong>🌟 Best Overall Time to Visit:</strong> January to April & during Chithirai Thiruvizha</p>
+    </div>
+  </section>
+</div>
+
+<!-- Prasadam Info -->
+<div style="margin-top: 20px; background-color: #ffe0b2; padding: 20px; border-radius: 10px;">
+  <h3 style="color:#6d4c41; font-family: Arial, sans-serif;">🍮 Meenakshi Temple Prasadam</h3>
+  <p style="font-size: 17px; text-align: justify; padding: 10px; font-family: Arial, sans-serif; color: #4e342e;">
+    At the majestic <strong>Meenakshi Amman Temple</strong> in Madurai, Tamil Nadu, devotees receive sacred <em>prasadam</em> offerings such as <strong>Puliyodarai</strong> (tamarind rice), <strong>Sakkarai Pongal</strong> (sweet rice), <strong>Laddu</strong>, and <strong>Curd Rice</strong>. These items are lovingly prepared and offered to Goddess Meenakshi and Lord Sundareswarar during daily rituals and major festivals like Meenakshi Thirukalyanam and Chithirai Festival.
+  </p>
+
+  <ul style="font-size: 16px; padding-left: 20px; color: #4e342e; font-family: Arial, sans-serif;">
+    <li><strong>📍 Location:</strong> Prasadam counters located inside the temple complex and near the North Tower entrance</li>
+    <li><strong>⏰ Timings:</strong> 6:00 AM to 12:30 PM and 4:00 PM to 8:30 PM</li>
+    <li><strong>💰 Cost:</strong> Most prasadam is distributed free during temple hours; special offerings may be available at a nominal price</li>
+  </ul>
+</div>
+
+   
+
+    <h2>Location</h2>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3930.1734944640816!2d78.11676687534852!3d9.919504490181831!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b00c58461e46987%3A0xf134621ce5286703!2sMeenakshi%20Amman%20Temple!5e0!3m2!1sen!2sin!4v1707919961190!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+    <h2>360° Temple View</h2>
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!4v1750308327389!6m8!1m7!1sCAoSFkNJSE0wb2dLRUlDQWdJQy1qY0t1WFE.!2m2!1d9.91950446357184!2d78.11934176348691!3f88.92964224287378!4f30.152826476638793!5f0.7820865974627469" 
+      allowfullscreen 
+      loading="lazy">
+    </iframe>
+  </section>
+
+<!-- Toggle Button -->
+<button onclick="toggleMeenakshi()" id="meenakshi-btn" style="margin: 20px auto; display: block; background-color: #6d4c41; color: white; border: none; padding: 10px 20px; border-radius: 8px; font-size: 16px;">
+  🧭 View Travel Essentials – Meenakshi Temple
+</button>
+
+<!-- Travel Section -->
+<div id="meenakshi-section" style="display:none; background-color:#fff3cd; padding: 30px; border-radius: 12px; margin-top: 20px;">
+  <h2 style="text-align:center; color:#6d4c41;">🧭 Meenakshi Temple Travel Essentials</h2>
+
+  <div style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center;">
+
+    <!-- Railway -->
+    <div style="background:#ffffff; padding:20px; border-radius:12px; flex: 1 1 280px; max-width: 300px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+      <h3 style="color:#6d4c41;">🚉 Nearest Railway Station</h3>
+      <p><strong>Madurai Junction</strong><br>📍 2 km from the temple<br>Auto rickshaws, cabs, and buses available</p>
+      <a href="https://www.irctc.co.in/nget/train-search" target="_blank" style="display:inline-block; margin-top:10px; padding:8px 15px; background:#6d4c41; color:white; text-decoration:none; border-radius:6px;">
+        🚆 Book Train Tickets
+      </a>
+    </div>
+       <!-- Airport -->
+    <div style="background:#ffffff; padding:20px; border-radius:12px; flex: 1 1 280px; max-width: 300px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+      <h3 style="color:#6d4c41;">✈ Nearest Airport</h3>
+      <p><strong>Madurai International Airport</strong><br>📍 12 km from the temple<br>Cab and prepaid taxi services available</p>
+      <a href="https://www.makemytrip.com/flights/" target="_blank" style="display:inline-block; margin-top:10px; padding:8px 15px; background:#6d4c41; color:white; text-decoration:none; border-radius:6px;">
+        ✈ Book Flight Tickets
+      </a>
+    </div>
+
+    <!-- Road -->
+    <div style="background:#ffffff; padding:20px; border-radius:12px; flex: 1 1 280px; max-width: 300px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+      <h3 style="color:#6d4c41;">🚌 By Road</h3>
+      <p>Well-connected by road from Chennai, Coimbatore, Tiruchirapalli<br>TNSTC and private bus services available</p>
+    </div>
+
+    <!-- Nearby Places -->
+    <div style="background:#ffffff; padding:20px; border-radius:12px; flex: 1 1 280px; max-width: 300px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+      <h3 style="color:#6d4c41;">🧳 Nearby Places</h3>
+      <ul style="padding-left: 16px;">
+        <li>📍 Thirumalai Nayakkar Palace – 2 km</li>
+        <li>📍 Gandhi Memorial Museum – 4 km</li>
+        <li>📍 Alagar Kovil – 21 km</li>
+        <li>📍 Pazhamudircholai – 25 km</li>
+      </ul>
+    </div>
+       <!-- Hotels -->
+    <div style="background:#ffffff; padding:20px; border-radius:12px; flex: 1 1 280px; max-width: 300px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+      <h3 style="color:#6d4c41;">🏨 Nearby Hotels</h3>
+      <p>Heritage Madurai<br>Hotel Supreme<br>Astoria Hotels by Sparsa<br>Local lodges near temple</p>
+    </div>
+
+    <!-- Tips -->
+    <div style="background:#ffffff; padding:20px; border-radius:12px; flex: 1 1 280px; max-width: 300px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+      <h3 style="color:#6d4c41;">📝 Travel Tips</h3>
+      <p>✔ Strict dress code – traditional attire preferred<br>✔ Photography not allowed inside sanctum<br>✔ Temple opens by 4:30 AM<br>✔ Official site:</p>
+      <a href="https://www.maduraimeenakshi.org/" target="_blank">maduraimeenakshi.org</a>
+    </div>
+
+  </div>
+</div>
+
+  <p><a href="index.html">← Back to Home</a></p>
+
+    <!-- 🛕 Floating TempleChatbot -->
+<div id="chatbot-icon" onclick="toggleChat()">🛕</div>
+
+<div id="chatbot-window" class="chatbot">
+  <div id="chat-box"></div>
+  <input type="text" id="user-input" placeholder="Ask about temples in Bharat">
+  <button onclick="sendMessage()">Send</button>
+</div>
+
+<!-- Load chatbot logic -->
+<script src="chatbot.js"></script>
+  
+  <script>
+  let utterance;
+
+  function speakText(id) {
+    const element = document.getElementById(id);
+    if (!element) {
+      alert("Element with ID '" + id + "' not found.");
+      return;
+    }
+    stopSpeech(); // Stop any existing speech
+    utterance = new SpeechSynthesisUtterance(element.innerText);
+    utterance.lang = 'en-IN'; // or 'en-US' if IN doesn't work
+    utterance.rate = 1;
+    utterance.pitch = 1;
+    speechSynthesis.speak(utterance);
+  }
+
+  function pauseSpeech() {
+    if (speechSynthesis.speaking && !speechSynthesis.paused) {
+      speechSynthesis.pause();
+    }
+  }
+
+  function resumeSpeech() {
+    if (speechSynthesis.paused) {
+      speechSynthesis.resume();
+    }
+  }
+
+  function stopSpeech() {
+    speechSynthesis.cancel();
+  }
+</script>
+<script>
+  function toggleMeenakshi() {
+    const section = document.getElementById("meenakshi-section");
+    const btn = document.getElementById("meenakshi-btn");
+    const isHidden = section.style.display === "none";
+
+    section.style.display = isHidden ? "block" : "none";
+    btn.innerText = isHidden ? "❌ Hide Travel Essentials – Meenakshi Temple" : "🧭 View Travel Essentials – Meenakshi Temple";
+    btn.setAttribute("aria-expanded", isHidden);
+
+    if (isHidden) {
+      section.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  }
+</script>
+<!-- Toggle Script -->
+<script>
+  function toggleMeenakshiFestivals() {
+    const section = document.getElementById("meenakshi-festivals");
+    const btn = document.getElementById("meenakshi-fest-toggle");
+    if (section.style.display === "none") {
+      section.style.display = "block";
+      btn.innerText = "❌ Hide Festival Calendar – Meenakshi Temple";
+    } else {
+      section.style.display = "none";
+      btn.innerText = "🎉 Show Festival Calendar – Meenakshi Temple";
+    }
+  }
+</script>
+
+
+</body>
+</html>

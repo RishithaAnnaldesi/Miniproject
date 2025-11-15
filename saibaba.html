@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>saibaba Temple</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+  <!-- Google Translate -->
+  <script type="text/javascript">
+    function googleTranslateElementInit() {
+      new google.translate.TranslateElement({
+        pageLanguage: 'en',
+        includedLanguages: 'en,hi,ta,te,kn,ml,gu,bn,pa,ur',
+        layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+      }, 'google_translate_element');
+    }
+  </script>
+  <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
+
+  <style>
+    body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to right, #fff8e1, #e3f2fd); /* Soft temple-like colors */
+  text-align: center;
+   }
+
+    header {
+  background-color: #dec10b;
+  color: black;
+  padding: 25px;
+  font-size: 34px;
+  font-weight: bold;
+  text-shadow: 1px 1px 1px #ffffffaa;
+  letter-spacing: 1px;
+}
+
+    section {
+      max-width: 1200px;
+      margin: 20px auto;
+      padding: 20px;
+      background-color: #fff;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      border-radius: 10px;
+      text-align: left;
+    }
+
+    section h2 {
+      color: #1a237e;
+      border-bottom: 2px solid #ccc;
+      padding-bottom: 5px;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      margin: 20px 0;
+      border-radius: 10px;
+    }
+
+    iframe {
+      width: 100%;
+      height: 400px;
+      border: none;
+      border-radius: 10px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 10px;
+      line-height: 1.6;
+    }
+
+    a {
+      text-decoration: none;
+      font-size: 18px;
+      color: #000;
+    }
+
+    a:hover {
+      color: #dec10b;
+    }
+
+    #chatbot-btn {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #dec10b;
+  border: none;
+  border-radius: 50%;
+  padding: 15px;
+  font-size: 24px;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.25);
+}
+
+#chatbot-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.3);
+}
+
+
+    #google_translate_element {
+      position: fixed;
+      top: 10px;
+      right: 10px;
+      z-index: 1000;
+    }
+     .travel-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.travel-btn {
+  background: #fff3cd;
+  border: 2px solid #ffe082;
+  border-radius: 14px;
+  padding: 20px;
+  width: 240px;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: 0.3s ease;
+  cursor: pointer;
+}
+
+.travel-btn:hover {
+  background-color: #ffecb3;
+  transform: scale(1.03);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.travel-btn h3 {
+  margin-bottom: 10px;
+  color: #6d4c41;
+  font-size: 18px;
+}
+
+#travel-btn {
+  background-color: #dec10b;
+  color: black;
+  font-weight: bold;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  margin: 20px auto;
+  display: block;
+  transition: background 0.3s ease;
+}
+
+#travel-btn:hover {
+  background-color: #c9ab09;
+}
+  </style>
+</head>
+
+<body>
+  <header> SHIRIDI SAIBABA TEMPLE</header>
+
+  <!-- Google Translate -->
+  <div id="google_translate_element"></div>
+
+  <section>
+    <h2>History of  Shiridi SaibabaTemple</h2>
+   <img src="https://www.templepurohit.com/wp-content/uploads/2015/05/Shirdi-Sai-Baba-Temple-Maharashtra-1_TemplePurohit.jpg" alt="Temple View">
+    <p id="history">
+       The story of the construction of this temple is very interesting. The temple has been built by a millionaire from Nagpur, Gopal Rao Booty, who was a great follower of Sai Baba. The initial idea was to construct a wadaa. The intention was to have a place as a restroom as well as a temple for Krishna.
+       As the story goes, once Gopal Rao and his friend Shaama (a fellow Sai devotee) were sleeping. Gopal Rao had a dream, where Sai Baba appeared and said, “Let there be a wadaa with a temple so that I can satisfy the desires of all.”  Booty woke up and shared his dream with Shaama, who was in tears because he also had the same dream. They both were touched by this miracle. They made rough sketches and shared them with Kakasaheb Dixit. Then, they all went to Sai Baba to take his permission to construct the temple. Baba approved the project and gave his blessings to it.
+       The work began around 1915. Since it is built in stone, it was known as Dagadi Wada. Shaama personally supervised the construction process. While passing through the site Baba also used to give suggestions sometimes. The Temple premise was renovated in the year 1998-99 and is equipped with all the necessary support facilities.
+        
+
+    </p>
+    <div>
+  <button onclick="speakText('history')">🔊 Speak</button>
+  <button onclick="pauseSpeech()">⏸️ Pause</button>
+  <button onclick="resumeSpeech()">▶️ Resume</button>
+  <button onclick="stopSpeech()">⏹️ Stop</button>
+</div>
+
+
+    <h2>Significance of the Temple</h2>
+    <center><img src="https://4.bp.blogspot.com/-p-NWdXls2Gc/WZkpST4t3aI/AAAAAAAAA3I/idpa1A9XFVEBALsGLqipI0rjtosVGf2yACLcBGAs/s1600/27c40d363c67a3016140831b84eadf9f.jpg" alt="Deity"></center>
+    <p id="significance">
+         Shirdi Sai Baba holds great significance in the hearts of his devotees. He is revered as a spiritual saint and a symbol of love, compassion, and selfless service. Devotees believe that Sai Baba has the power to fulfill their wishes and guide them on the path of righteousness. His teachings emphasize the importance of faith, devotion, and treating all beings with love and respect.SAI meaning Sakshaat Ishwar - 'The absolute God'.      
+    </p>
+    <button onclick="speakText('significance')">🔊 Speak</button>
+    <button onclick="pauseSpeech()">⏸️ Pause</button>
+    <button onclick="resumeSpeech()">▶️ Resume</button>
+    <button onclick="stopSpeech()">⏹️ Stop</button>
+
+
+    <h2>Timings</h2>
+    <p>The temple is open every day with these timings:</p>
+    <p>The Sai Baba temple is open from 5 AM to 11 PM</p>
+    
+    <!-- Toggle Button -->
+<button onclick="toggleShirdiFest()" id="toggle-shirdi-btn"
+  style="margin: 20px auto; display: block; background-color: #a1887f; color: white; border: none; padding: 10px 20px; border-radius: 8px; font-size: 16px;">
+  🙏 Show Festival Calendar – Shirdi Sai Baba Temple
+</button>
+
+<!-- Festival Info Section -->
+<div id="shirdi-festival-wrapper" style="display: none;">
+  <section id="festival-calendar" style="background-color:#fbe9e7; padding: 30px; border-radius: 15px; margin-top: 40px;">
+    <h2 style="text-align:center; color:#4e342e;">📅 Festival Calendar – Shirdi Sai Baba Temple</h2>
+    <p style="text-align:center; font-size:16px; color:#5d4037;">
+      Shirdi hosts grand celebrations centered around Sai Baba’s life and teachings, attracting devotees year-round.
+    </p>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; margin-top: 30px;">
+
+      <div style="background:#ffe0b2; padding:20px; border-radius:12px;">
+        <h3 style="color:#6d4c41;">🕯️ Sai Baba Punyatithi (Oct)</h3>
+        <p>Observed in the month of Ashwin (Sep–Oct). Marks Baba’s Mahasamadhi. 3-day event with bhajans, processions & annadanam.</p>
+        <strong>Best Time:</strong> Full 3 days (usually around Oct 15th).
+      </div>
+
+      <div style="background:#fff3e0; padding:20px; border-radius:12px;">
+        <h3 style="color:#6d4c41;">🎂 Sai Baba Jayanti (Sep)</h3>
+        <p>Celebrated as the birth anniversary of Sai Baba. Includes Guru Pujas, palkhi processions and Vedic recitations.</p>
+        <strong>Best Time:</strong> Jayanti morning & palkhi procession.
+      </div>
+
+      <div style="background:#ffe0b2; padding:20px; border-radius:12px;">
+        <h3 style="color:#6d4c41;">🌸 Ram Navami (March/April)</h3>
+        <p>Major festival at Shirdi temple, initiated by Baba himself. Massive crowd, spiritual discourses, and music bhajans.</p>
+        <strong>Best Time:</strong> Day before & Ram Navami morning.
+      </div>
+
+      <div style="background:#fff3e0; padding:20px; border-radius:12px;">
+        <h3 style="color:#6d4c41;">📿 Guru Purnima (June/July)</h3>
+        <p>Special significance in Shirdi. Devotees perform pada puja and participate in continuous bhajans.</p>
+        <strong>Best Time:</strong> Early morning pooja & night bhajans.
+      </div>
+
+      <div style="background:#ffe0b2; padding:20px; border-radius:12px;">
+        <h3 style="color:#6d4c41;">🛕 Daily Kakad Aarti & Sevas</h3>
+        <p>Even on non-festival days, the 4 daily aartis, dhuni puja, and food offerings (prasadam) bring thousands of visitors.</p>
+        <strong>Best Time:</strong> 4:30 AM (Kakad Aarti) or 12 Noon (Madhyan Aarti).
+      </div>
+
+    </div>
+
+    <div style="text-align:center; margin-top:30px;">
+      <p style="font-size:16px; color:#6d4c41;">✨ <strong>Best Time to Visit:</strong> October (Punyatithi), March–April (Ram Navami), and weekday mornings year-round</p>
+    </div>
+  </section>
+</div>
+<section id="shirdi-prasadam" style="background-color:#e9ebd4; padding: 30px; border-radius: 15px; margin-top: 40px;">
+  <h2 style="text-align:center; color:#6d4c41;">🍮 Prasadam & 🍛 Annadanam – Shirdi Sai Baba Temple</h2>
+
+  <!-- Prasadam Info -->
+  <div style="margin-top: 20px;">
+    <h3 style="color:#6d4c41;">🍮 Sai Baba Prasadam</h3>
+    <p style="font-size: 17px; text-align: justify; padding: 10px;">
+      The <strong>prasadam</strong> offered at Shirdi Temple includes sweets like <em>laddus</em>, <em>pedas</em>, and <em>dry fruit packets</em>. These are available at official counters within the temple complex.
+    </p>
+    <p style="font-size: 17px; text-align: justify; padding: 10px;">
+      All prasadam items are <strong>specially blessed</strong> after being offered to Sai Baba’s idol during Aarti and distributed to devotees.
+    </p>
+    <ul style="font-size: 16px; padding-left: 20px;">
+      <li><strong>📍 Location:</strong> Prasadam Counters near Gate No.1</li>
+      <li><strong>⏰ Timings:</strong> 7:00 AM to 9:00 PM daily</li>
+      <li><strong>💳 Payment:</strong> Cash & card accepted</li>
+    </ul>
+  </div>
+
+  <!-- Annadanam Info -->
+  <div style="margin-top: 30px;">
+    <h3 style="color:#6d4c41;">🍛 Sai Prasadalaya (Annadanam)</h3>
+    <p style="font-size: 17px; text-align: justify; padding: 10px;">
+      The <strong>Sai Prasadalaya</strong> serves free or subsidized meals to thousands of pilgrims every day in Shirdi. Operated by the <strong>Shri Saibaba Sansthan Trust</strong>, this facility is clean, spacious, and offers healthy vegetarian meals to all.
+    </p>
+
+    <ul style="font-size: 16px; padding-left: 20px;">
+      <li><strong>📍 Location:</strong> Near Sai Temple, Shirdi</li>
+      <li><strong>⏰ Timings:</strong> 10:00 AM – 10:00 PM</li>
+      <li><strong>🍽️ Meal Includes:</strong> Chapati, Sabzi, Rice, Dal, Pickle</li>
+    </ul>
+
+    <div style="text-align:center; margin-top: 20px;">
+      <a href="https://online.sai.org.in/" target="_blank"
+         style="padding: 10px 16px; background-color: #d8c0e7; color: white; text-decoration: none; border-radius: 8px; font-weight: bold;">
+        🙏 Donate or Book Prasadam Online
+      </a>
+    </div>
+  </div>
+</section>
+
+
+    <h2>Location</h2>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3754.730628614011!2d74.47302027552716!3d19.766596081585444!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bdc5b95bf70c2f7%3A0x23dbc9b2db45374!2sShri%20Sai%20Baba%20Temple%20Shirdi!5e0!3m2!1sen!2sin!4v1707931855745!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+
+    <h2>360° Temple View</h2>
+    <iframe 
+      src="https://www.google.com/maps/embed?pb=!4v1750308267385!6m8!1m7!1sCAoSFkNJSE0wb2dLRUlDQWdJREdsTWY3Unc.!2m2!1d19.76602875733277!2d74.47757417316218!3f279.46524597058186!4f0!5f0.7820865974627469" 
+      allowfullscreen 
+      loading="lazy">
+    </iframe>
+  </section>
+  <!-- Toggle Button -->
+<button onclick="toggleTravel()" id="travel-btn" style="margin: 20px auto; display: block; background-color: #6d4c41; color: white; border: none; padding: 10px 20px; border-radius: 8px; font-size: 16px;">
+  🧭 View Travel Essentials
+</button>
+
+<!-- Travel Info Section -->
+<div id="travel-section" style="display:none; background-color: #fff3cd; padding: 30px; border-radius: 12px; margin-top: 20px;">
+  <h2 style="text-align:center; color:#6d4c41;">🧭 Shirdi Sai Baba Temple Travel Essentials</h2>
+
+  <div class="travel-buttons" style="display: flex; flex-wrap: wrap; gap: 20px; justify-content: center;">
+
+    <!-- Railway -->
+    <div class="travel-btn" style="background: #ffffff; padding: 20px; border-radius: 12px; width: 280px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+      <h3 style="color:#6d4c41;">🚉 Railway Station</h3>
+      <p><strong>Sainagar Shirdi (SNSI)</strong><br>📍 3 km from temple<br>Local autos & e-rickshaws available</p>
+      <a href="https://www.irctc.co.in/nget/train-search" target="_blank" style="display:inline-block; margin-top:10px; padding:8px 15px; background:#6d4c41; color:white; text-decoration:none; border-radius:6px;">
+        🚆 Book Train to Shirdi
+      </a>
+    </div>
+
+    <!-- Airport -->
+    <div class="travel-btn" style="background: #ffffff; padding: 20px; border-radius: 12px; width: 280px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+      <h3 style="color:#6d4c41;">✈️ Nearest Airport</h3>
+      <p><strong>Shirdi International Airport (SAG)</strong><br>📍 15 km from temple<br>Flights from Mumbai, Hyderabad, Delhi</p>
+      <a href="https://www.makemytrip.com/flights/" target="_blank" style="display:inline-block; margin-top:10px; padding:8px 15px; background:#6d4c41; color:white; text-decoration:none; border-radius:6px;">
+        ✈️ Book Flight to Shirdi
+      </a>
+    </div>
+
+    <!-- By Road -->
+    <div class="travel-btn" style="background: #ffffff; padding: 20px; border-radius: 12px; width: 280px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+      <h3 style="color:#6d4c41;">🚌 By Road</h3>
+      <p>Well connected via MSRTC buses from Pune, Nashik, Mumbai<br>Private cabs and buses also available</p>
+      <a href="https://tgsrtc.telangana.gov.in/reservation-booking-service-home" target="_blank"
+     style="display:inline-block; margin-top:10px; padding:8px 15px; background:#6d4c41; color:white; text-decoration:none; border-radius:6px;">
+    🚌 Book Bus Tickets (TSRTC)
+  </a>
+    </div>
+
+    <!-- Nearby Places -->
+    <div class="travel-btn" style="background: #ffffff; padding: 20px; border-radius: 12px; width: 280px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+      <h3 style="color:#6d4c41;">🧳 Nearby Places to Visit</h3>
+      <ul style="padding-left: 16px; font-size: 15px;">
+        <li>📍 Dwarkamai Mosque – 200 m</li>
+        <li>📍 Chavadi – 300 m</li>
+        <li>📍 Sai Baba Museum – 400 m</li>
+        <li>📍 Lendi Baug Garden – 500 m</li>
+        <li>📍 Maruti Mandir – 350 m</li>
+      </ul>
+    </div>
+
+    <!-- Hotels -->
+    <div class="travel-btn" style="background: #ffffff; padding: 20px; border-radius: 12px; width: 280px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+      <h3 style="color:#6d4c41;">🏨 Nearby Hotels</h3>
+      <p>Sai Ashram Bhakt Niwas<br>Sun-n-Sand Hotel<br>Temple Devasthanam Rooms</p>
+    </div>
+
+    <!-- Tips & Darshan -->
+    <div class="travel-btn" style="background: #ffffff; padding: 20px; border-radius: 12px; width: 280px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+      <h3 style="color:#6d4c41;">📝 Travel Tips</h3>
+      <p>✔ Visit early morning for Kakad Aarti<br>✔ Mobile lockers available<br>✔ Dress modestly<br>✔ Use official Darshan booking site</p>
+      <p>✔ Book Darshan at <a href="https://online.sai.org.in/" target="_blank">online.sai.org.in</a></p>
+    </div>
+
+  </div>
+</div>
+
+  <p><a href="index.html">← Back to Home</a></p>
+
+    <!-- 🛕 Floating TempleChatbot -->
+<div id="chatbot-icon" onclick="toggleChat()">🛕</div>
+
+<div id="chatbot-window" class="chatbot">
+  <div id="chat-box"></div>
+  <input type="text" id="user-input" placeholder="Ask about temples in Bharat">
+  <button onclick="sendMessage()">Send</button>
+</div>
+
+<!-- Load chatbot logic -->
+<script src="chatbot.js"></script>
+  
+  <script>
+  let utterance;
+
+  function speakText(id) {
+    const element = document.getElementById(id);
+    if (!element) {
+      alert("Element with ID '" + id + "' not found.");
+      return;
+    }
+    stopSpeech(); // Stop any existing speech
+    utterance = new SpeechSynthesisUtterance(element.innerText);
+    utterance.lang = 'en-IN'; // or 'en-US' if IN doesn't work
+    utterance.rate = 1;
+    utterance.pitch = 1;
+    speechSynthesis.speak(utterance);
+  }
+
+  function pauseSpeech() {
+    if (speechSynthesis.speaking && !speechSynthesis.paused) {
+      speechSynthesis.pause();
+    }
+  }
+
+  function resumeSpeech() {
+    if (speechSynthesis.paused) {
+      speechSynthesis.resume();
+    }
+  }
+
+  function stopSpeech() {
+    speechSynthesis.cancel();
+  }
+</script>
+<script>
+  function toggleShirdiFest() {
+    const section = document.getElementById("shirdi-festival-wrapper");
+    section.style.display = section.style.display === "none" ? "block" : "none";
+  }
+</script>
+<script>
+  function toggleTravel() {
+    const section = document.getElementById("travel-section");
+    const btn = document.getElementById("travel-btn");
+
+    if (section.style.display === "none") {
+      section.style.display = "block";
+      btn.innerText = "❌ Hide Travel Essentials";
+    } else {
+      section.style.display = "none";
+      btn.innerText = "🧭 View Travel Essentials";
+    }
+  }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,107 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Famous Temples of Kerala</title>
+  <style>
+ body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f0f0f8;
+    margin: 0;
+    padding: 0;
+  }
+
+  .header {
+    text-align: center;
+    font-size: 32px;
+    background-color: #f1896f;
+    color: white;
+    padding: 25px;
+    font-weight: bold;
+    letter-spacing: 1px;
+  }
+
+  .container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 40px 20px;
+  }
+
+  .card {
+    background: white;
+    border-radius: 12px;
+    width: 280px;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    text-align: center;
+  }
+
+  .card:hover {
+    transform: translateY(-5px);
+  }
+
+  .card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+  }
+
+  .card h3 {
+    margin: 15px 0 10px;
+    font-size: 20px;
+    color: #333;
+  }
+
+  .card a {
+    display: inline-block;
+    margin-bottom: 20px;
+    padding: 10px 20px;
+    background-color: #d53e14;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: background-color 0.3s ease;
+  }
+
+  .card a:hover {
+    background-color: #b9340f;
+  }
+
+  @media screen and (max-width: 768px) {
+    .container {
+      flex-direction: column;
+      align-items: center;
+    }
+  }
+</style>
+</head>
+<body>
+
+<div class="header">Famous Temples in Tamil Nadu</div>
+
+<div class="container">
+  <div class="card">
+    <img src="images/padma.jpeg" alt="Meenakshi Temple">
+    <h3>Padmanabhaswamy Temple</h3>
+    <a href="Padmanabhaswamy.html">Explore</a>
+  </div>
+  <div class="card">
+    <img src="images/sabrimala.jpg" alt="Sabarimala Temple">
+    <h3>Sabarimala Temple</h3>
+    <a href="sabarimala.html">Explore</a>
+  </div>
+  <div class="card">
+    <img src="images/guruvayoor.jpg" alt=" Guruvayoor Temple">
+    <h3> Guruvayoor  Temple</h3>
+    <a href="guruvayoor.html">Explore</a>
+  </div>
+</div>
+ <center><p><a href="index.html">← Back to Home</a></p></center>
+</body>
+</html>
